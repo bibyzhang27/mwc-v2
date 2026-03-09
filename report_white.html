@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>MWC 2026 核心厂商参展亮点</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Noto+Sans+SC:wght@300;400;500;700;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg-deep: #ffffff;
+    --bg-card: #ffffff;
+    --accent-blue: #2563eb;
+    --accent-light: #3b82f6;
+    --text-primary: #1a1a2e;
+    --text-secondary: #4a5568;
+    --text-dim: #9ca3af;
+    --border-color: #e5e7eb;
+    --border-light: #f3f4f6;
+    --tag-bg: #eff6ff;
+    --tag-border: #bfdbfe;
+    --tag-text: #2563eb;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html {
+    font-size: 16px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    background: var(--bg-deep);
+    color: var(--text-primary);
+    font-family: 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif;
+    line-height: 1.7;
+    overflow-x: hidden;
+  }
+
+  .page-wrapper {
+    max-width: 640px;
+    margin: 0 auto;
+    padding-bottom: 40px;
+  }
+
+  /* ===== HERO SECTION ===== */
+  .hero {
+    padding: 40px 20px 32px;
+    border-bottom: 1px solid var(--border-color);
+  }
+
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: var(--tag-bg);
+    border: 1px solid var(--tag-border);
+    border-radius: 20px;
+    padding: 4px 14px;
+    font-family: 'Space Mono', monospace;
+    font-size: 10px;
+    color: var(--tag-text);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 18px;
+  }
+
+  .hero-badge::before {
+    content: '';
+    width: 6px;
+    height: 6px;
+    background: var(--accent-blue);
+    border-radius: 50%;
+  }
+
+  .hero h1 {
+    font-family: 'Noto Sans SC', sans-serif;
+    font-size: 28px;
+    font-weight: 900;
+    line-height: 1.3;
+    color: var(--text-primary);
+    margin-bottom: 14px;
+  }
+
+  .hero-subtitle {
+    font-size: 13.5px;
+    color: var(--text-secondary);
+    line-height: 1.8;
+    max-width: 540px;
+  }
+
+  .hero-subtitle strong {
+    color: var(--accent-blue);
+    font-weight: 600;
+  }
+
+  .hero-meta {
+    display: flex;
+    gap: 24px;
+    margin-top: 20px;
+  }
+
+  .hero-meta-item {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .hero-meta-label {
+    font-family: 'Space Mono', monospace;
+    font-size: 10px;
+    color: var(--text-dim);
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+  }
+
+  .hero-meta-value {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--accent-blue);
+  }
+
+  /* ===== SECTION LABEL ===== */
+  .section-label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 0 20px;
+    margin-top: 32px;
+    margin-bottom: 16px;
+  }
+
+  .section-label .line {
+    width: 3px;
+    height: 18px;
+    background: var(--accent-blue);
+    border-radius: 2px;
+  }
+
+  .section-label h2 {
+    font-family: 'Orbitron', 'Noto Sans SC', sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: var(--text-primary);
+  }
+
+  /* ===== VENDOR SECTION ===== */
+  .vendor-section {
+    padding: 0 16px;
+  }
+
+  .vendor-card {
+    background: var(--bg-card);
+    border: none;
+    border-radius: 0;
+    overflow: hidden;
+    margin-bottom: 0;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--border-color);
+  }
+
+  .vendor-card:last-child {
+    border-bottom: none;
+  }
+
+  .vendor-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 16px 12px;
+    border-bottom: none;
+  }
+
+  .vendor-logo {
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    overflow: hidden;
+    background: #f8f9fa;
+    border: 1px solid var(--border-color);
+  }
+
+  .vendor-logo img {
+    width: 75%;
+    height: 75%;
+    object-fit: contain;
+  }
+
+  .vendor-logo.text-logo {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 10px;
+    font-weight: 900;
+    color: #fff;
+    background: none;
+    border: none;
+  }
+
+  .vendor-logo.oppo { background: linear-gradient(135deg, #1a6b3c, #2ecc71); }
+  .vendor-logo.vivo { background: linear-gradient(135deg, #003cff, #7b61ff); }
+  .vendor-logo.lenovo { background: linear-gradient(135deg, #e60012, #ff4d4d); }
+
+  .vendor-info h3 {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--text-primary);
+    line-height: 1.3;
+  }
+
+  .vendor-info .vendor-tag {
+    font-size: 11px;
+    color: var(--accent-blue);
+    font-family: 'Noto Sans SC', sans-serif;
+    letter-spacing: 0.3px;
+  }
+
+  .vendor-body {
+    padding: 14px 16px 16px;
+  }
+
+  .vendor-product {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--accent-blue);
+    margin-bottom: 6px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .vendor-product::before {
+    content: '▸';
+    color: #e11d48;
+  }
+
+  .vendor-desc {
+    font-size: 12.5px;
+    color: var(--text-secondary);
+    line-height: 1.75;
+    margin-bottom: 10px;
+  }
+
+  .vendor-desc strong {
+    color: var(--text-primary);
+    font-weight: 600;
+  }
+
+  .vendor-highlights {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin-bottom: 12px;
+  }
+
+  .vendor-highlights li {
+    font-size: 12px;
+    color: var(--text-secondary);
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    line-height: 1.6;
+  }
+
+  .vendor-highlights li::before {
+    content: '';
+    width: 4px;
+    height: 4px;
+    background: var(--accent-blue);
+    border-radius: 50%;
+    flex-shrink: 0;
+    margin-top: 7px;
+  }
+
+  .vendor-price {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: var(--tag-bg);
+    border: 1px solid var(--tag-border);
+    border-radius: 8px;
+    padding: 5px 12px;
+    font-family: 'Space Mono', monospace;
+    font-size: 12px;
+    color: var(--accent-blue);
+    margin-bottom: 12px;
+  }
+
+  .vendor-price .label {
+    color: var(--text-dim);
+    font-size: 10px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+
+  .vendor-images {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin-top: 10px;
+  }
+
+  .vendor-images.single {
+    grid-template-columns: 1fr;
+  }
+
+  .vendor-images.single .img-wrap {
+    aspect-ratio: auto;
+    height: 187.5px;
+  }
+
+  .vendor-images.triple {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .vendor-images.triple .img-wrap:first-child {
+    grid-column: 1 / -1;
+  }
+
+  .img-wrap {
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative;
+    aspect-ratio: 16/10;
+    background: #f3f4f6;
+    border: 1px solid var(--border-color);
+  }
+
+  .img-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  .img-caption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 16px 10px 5px;
+    background: linear-gradient(transparent, rgba(0,0,0,0.55));
+    font-size: 10px;
+    color: rgba(255,255,255,0.85);
+    text-align: center;
+    font-family: 'Space Mono', monospace;
+  }
+
+  /* ===== STRATEGY TAG ===== */
+  .strategy-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    background: #faf5ff;
+    border: 1px solid #e9d5ff;
+    border-radius: 6px;
+    padding: 3px 10px;
+    font-size: 10.5px;
+    color: #7c3aed;
+    font-weight: 500;
+    letter-spacing: 0.3px;
+    margin-bottom: 8px;
+  }
+
+  /* ===== SECTION DIVIDER ===== */
+  .section-divider {
+    height: 1px;
+    background: var(--border-color);
+    margin: 8px 16px 0;
+  }
+
+  /* ===== SOURCES ===== */
+  .vendor-sources {
+    margin-top: 12px;
+    padding-top: 10px;
+    border-top: 1px solid var(--border-light);
+  }
+
+  .vendor-sources-label {
+    font-size: 9px;
+    color: var(--text-dim);
+    font-family: 'Space Mono', monospace;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+  }
+
+  .vendor-sources a {
+    display: block;
+    font-size: 10.5px;
+    color: var(--text-dim);
+    text-decoration: none;
+    line-height: 1.7;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .vendor-sources a::before {
+    content: '↗ ';
+    opacity: 0.5;
+  }
+
+  /* ===== FOOTER LINKS ===== */
+  .footer-links {
+    padding: 0 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 8px;
+  }
+
+  .footer-link {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    padding: 11px 14px;
+    text-decoration: none;
+  }
+
+  .footer-link.official {
+    border-color: var(--tag-border);
+  }
+
+  .footer-link-tag {
+    font-family: 'Space Mono', monospace;
+    font-size: 9px;
+    color: var(--tag-text);
+    background: var(--tag-bg);
+    border: 1px solid var(--tag-border);
+    border-radius: 4px;
+    padding: 2px 8px;
+    letter-spacing: 0.5px;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+  .footer-link-title {
+    font-size: 12px;
+    color: var(--text-secondary);
+    flex: 1;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .footer-link-url {
+    font-family: 'Space Mono', monospace;
+    font-size: 10px;
+    color: var(--text-dim);
+    flex-shrink: 0;
+  }
+
+  /* ===== FOOTER ===== */
+  .footer {
+    text-align: center;
+    padding: 32px 20px 20px;
+    border-top: 1px solid var(--border-color);
+    margin-top: 16px;
+  }
+
+  .footer p {
+    font-family: 'Space Mono', monospace;
+    font-size: 10px;
+    color: var(--text-dim);
+    letter-spacing: 1px;
+  }
+</style>
+</head>
+<body>
+<div class="page-wrapper">
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="hero-badge"><span>LIVE REPORT · MWC 2026</span></div>
+    <h1>世界移动通信大会<br>亮点速览</h1>
+    <p class="hero-subtitle">
+      核心洞察：各大厂商正通过大模型探索手机以外的<strong>新型AI终端形态</strong>，<strong>"具身智能"</strong>与<strong>"端侧AI"</strong>成为全场焦点。
+    </p>
+    <div class="hero-meta">
+      <div class="hero-meta-item">
+        <span class="hero-meta-label">DATE</span>
+        <span class="hero-meta-value">2026.03</span>
+      </div>
+      <div class="hero-meta-item">
+        <span class="hero-meta-label">LOCATION</span>
+        <span class="hero-meta-value">BARCELONA</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== HIGHLIGHTS ===== -->
+  <div class="section-label">
+    <div class="line"></div>
+    <h2>HIGHLIGHTS</h2>
+  </div>
+
+  <div class="vendor-section">
+
+    <!-- 荣耀 Honor -->
+    <article class="vendor-card">
+      <div class="vendor-header">
+        <div class="vendor-logo"><img src="images/logo_honor.png" alt="荣耀"></div>
+        <div class="vendor-info">
+          <h3>荣耀 Honor</h3>
+          <span class="vendor-tag">Robot Phone & 首款消费级人形机器人</span>
+        </div>
+      </div>
+      <div class="vendor-body">
+        <div class="vendor-product">核心产品 1：Robot Phone</div>
+        <div class="vendor-desc">
+          将微型相机和 4DoF 机械云台集成于手机，结合 AI 实现带情感的自动跟拍。
+        </div>
+        <div class="vendor-price">
+          <span class="label">预估价</span> ¥10,999 - ¥12,999
+        </div>
+        <div class="vendor-product">核心产品 2：首款消费级人形机器人 (Honor ROBOT)</div>
+        <div class="vendor-desc">
+          能执行后空翻、跳舞、走太空步，但相比宇树机器人，功能仍偏基础。
+        </div>
+        <div class="vendor-images single">
+          <div class="img-wrap">
+            <img src="images/honor_robotphone_stage.png" alt="荣耀Robot Phone发布会" loading="lazy">
+            <div class="img-caption">Robot Phone 发布会</div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- vivo -->
+    <article class="vendor-card">
+      <div class="vendor-header">
+        <div class="vendor-logo text-logo vivo">vivo</div>
+        <div class="vendor-info">
+          <h3>vivo</h3>
+          <span class="vendor-tag">X300 Ultra · 专业摄影套件</span>
+        </div>
+      </div>
+      <div class="vendor-body">
+        <div class="vendor-product">核心产品：X300 Ultra 专业摄影套件</div>
+        <div class="vendor-desc">
+          配备 400mm 外接长焦镜头，联合斯莫格定制专业手持 Cage（带冷靴、散热风扇）。
+        </div>
+        <div class="vendor-price">
+          <span class="label">起售价</span> ¥6,499 - ¥6,999；<span class="label">摄影套装预估价</span> ¥8,500 - ¥9,500
+        </div>
+        <div class="vendor-images single">
+          <div class="img-wrap">
+            <img src="images/vivo_new.png" alt="vivo X300 Ultra摄影套件" loading="lazy">
+            <div class="img-caption">X300 Ultra 专业摄影套件</div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- 小米 Xiaomi -->
+    <article class="vendor-card">
+      <div class="vendor-header">
+        <div class="vendor-logo"><img src="images/logo_xiaomi.png" alt="小米"></div>
+        <div class="vendor-info">
+          <h3>小米 Xiaomi</h3>
+          <span class="vendor-tag">Vision GT 纯电超跑概念车</span>
+        </div>
+      </div>
+      <div class="vendor-body">
+        <div class="vendor-product">核心产品：Vision GT 纯电超跑概念车</div>
+        <div class="vendor-desc">
+          核心理念为「由风塑形」，搭载 900V 碳化硅平台，支持近 <strong>1900 匹马力</strong>。
+        </div>
+        <div class="vendor-images single">
+          <div class="img-wrap">
+            <img src="images/xiaomi_vgt.jpg" alt="小米纯电超跑VGT概念车" loading="lazy">
+            <div class="img-caption">小米纯电超跑 VGT 概念车</div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- 联想 Lenovo -->
+    <article class="vendor-card">
+      <div class="vendor-header">
+        <div class="vendor-logo text-logo lenovo">联想</div>
+        <div class="vendor-info">
+          <h3>联想 Lenovo</h3>
+          <span class="vendor-tag">AI Workmate & Legion Go Fold</span>
+        </div>
+      </div>
+      <div class="vendor-body">
+        <div class="vendor-product">AI Workmate 数字看板</div>
+        <div class="vendor-desc">
+          本质是一台完整 PC，能将信息投射到桌面形成「轻量看板」，支持纸质草稿自动转化为结构化 PPT。
+        </div>
+        <div class="vendor-product">Legion Go Fold</div>
+        <div class="vendor-desc">
+          11.6 英寸 POLED 大屏折叠设备，配合磁吸键盘可变身 Win11 迷你笔记本。
+        </div>
+        <div class="vendor-images">
+          <div class="img-wrap">
+            <img src="images/lenovo_workmate_new.png" alt="联想AI Workmate" loading="lazy">
+            <div class="img-caption">AI Workmate</div>
+          </div>
+          <div class="img-wrap">
+            <img src="images/lenovo_fold_new2.png" alt="联想Legion Go Fold" loading="lazy">
+            <div class="img-caption">Legion Go Fold</div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- 传音 Tecno -->
+    <article class="vendor-card">
+      <div class="vendor-header">
+        <div class="vendor-logo"><img src="images/logo_tecno.png" alt="传音"></div>
+        <div class="vendor-info">
+          <h3>传音 Tecno</h3>
+          <span class="vendor-tag">磁吸模块化概念机</span>
+        </div>
+      </div>
+      <div class="vendor-body">
+        <div class="vendor-product">核心产品：模块化概念机</div>
+        <div class="vendor-desc">
+          展示 8 个磁吸模块（包括 121dB 大喇叭、长焦镜头、运动相机等）
+        </div>
+        <div class="vendor-images single">
+          <div class="img-wrap">
+            <img src="images/tecno_new.jpg" alt="传音磁吸模块化概念机" loading="lazy">
+            <div class="img-caption">磁吸模块化概念机</div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- Ulefone -->
+    <article class="vendor-card">
+      <div class="vendor-header">
+        <div class="vendor-logo"><img src="images/logo_ulefone.png" alt="Ulefone"></div>
+        <div class="vendor-info">
+          <h3>欧乐风 Ulefone</h3>
+          <span class="vendor-tag">三防智能终端 · 磁吸相机</span>
+        </div>
+      </div>
+      <div class="vendor-body">
+        <div class="vendor-product">核心产品：RugOne Xsnap 7 Pro</div>
+        <div class="vendor-desc">
+          带磁吸相机功能的三防手机，主打热成像、红外夜视等硬核技术。
+        </div>
+        <div class="vendor-images single">
+          <div class="img-wrap">
+            <img src="images/ulefone_rugone_new.jpg" alt="Ulefone三防手机" loading="lazy">
+            <div class="img-caption">RugOne Xsnap 7 Pro</div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- 华为 Huawei -->
+    <article class="vendor-card">
+      <div class="vendor-header">
+        <div class="vendor-logo"><img src="images/logo_huawei.png" alt="华为"></div>
+        <div class="vendor-info">
+          <h3>华为 Huawei</h3>
+          <span class="vendor-tag">U6GHz 全场景产品矩阵</span>
+        </div>
+      </div>
+      <div class="vendor-body">
+        <div class="vendor-product">技术亮点</div>
+        <div class="vendor-desc">
+          首发 U6GHz 全场景产品矩阵，利用 AI 优化网络协议，释放 5G-A 潜能并支持向 <strong>6G 平滑演进</strong>。
+        </div>
+        <div class="vendor-images single">
+          <div class="img-wrap">
+            <img src="images/huawei_booth.png" alt="华为MWC展台" loading="lazy">
+            <div class="img-caption">华为 MWC 2026 展台</div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- OPPO -->
+    <article class="vendor-card">
+      <div class="vendor-header">
+        <div class="vendor-logo text-logo oppo">OPPO</div>
+        <div class="vendor-info">
+          <h3>OPPO</h3>
+          <span class="vendor-tag">端侧大模型 Omni · 多模态AI先锋</span>
+        </div>
+      </div>
+      <div class="vendor-body">
+        <div class="vendor-product">技术亮点</div>
+        <div class="vendor-desc">
+          发布行业首个支持语音、视频、文本<strong>多模态输入</strong>的端侧大模型 Omni。支持实时视频流语义理解，断网环境下依然能流畅运行。
+        </div>
+        <div class="vendor-images single">
+          <div class="img-wrap">
+            <img src="images/oppo_omni.jpg" alt="OPPO端侧Omni模型" loading="lazy">
+            <div class="img-caption">端侧 Omni 多模态大模型演示</div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <p>MWC 2026 · BARCELONA · FIELD REPORT</p>
+  </footer>
+
+</div>
+</body>
+</html>
